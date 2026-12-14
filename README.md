@@ -26,10 +26,7 @@ Full stack developer. I build things for the fun of it. I use NixOS btw
   <a href="https://github.com/Anas2103/AiJobBoard"><img src="assets/project-aijobboard.svg" width="49%" alt="HireMatch · AI Job Board: Job board where AI scores each CV against the job (0-100) with feedback. Laravel 12 · React 19 · OpenAI · JWT · Zustand" /></a>
   <a href="https://github.com/Anas2103/SmartCoursePlatform"><img src="assets/project-smartcourse.svg" width="49%" alt="SmartCourse · Learning Platform: Online courses with lessons, quizzes, PDF certificates and Stripe payments. Laravel 11 · React 18 · TanStack Query · Stripe" /></a>
 </p>
-<p>
-  <a href="https://github.com/Anas2103/CarsRental"><img src="assets/project-carsrental.svg" width="49%" alt="CarsRental · Rental Manager: Car rental system with bookings, roles &amp; permissions and PayPal payments. Laravel 12 · React 19 · Spatie Permission · JWT" /></a>
-  <a href="https://github.com/Anas2103/StudentsCourseManager"><img src="assets/project-students.svg" width="49%" alt="Student &amp; Course Manager: School management app with 4 roles, grades, attendance and EN / FR / AR. Laravel 11 · React 18 · Tailwind · Sanctum" /></a>
-</p>
+
 <!-- projects:end -->
 
 ### GitHub stats
